@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+  <rect width="420" height="240" rx="8" fill="#F1F5F9"/>
+  <rect x="30" y="45" width="360" height="160" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <!-- Wrench 1 -->
+  <rect x="85" y="75" width="14" height="90" rx="4" fill="#1B365D"/>
+  <circle cx="92" cy="72" r="14" fill="#1B365D"/>
+  <circle cx="92" cy="72" r="6" fill="#FFFFFF"/>
+  <!-- Wrench 2 -->
+  <rect x="155" y="85" width="12" height="80" rx="4" fill="#D97706"/>
+  <circle cx="161" cy="82" r="12" fill="#D97706"/>
+  <circle cx="161" cy="82" r="5" fill="#FFFFFF"/>
+  <!-- Tire Lever / Hex Keys -->
+  <rect x="225" y="75" width="10" height="95" rx="3" fill="#475569"/>
+  <rect x="250" y="85" width="10" height="85" rx="3" fill="#64748B"/>
+  <!-- Chain Tool / Pump -->
+  <rect x="305" y="70" width="16" height="105" rx="4" fill="#1B365D"/>
+  <rect x="293" y="65" width="40" height="10" rx="3" fill="#D97706"/>
+  <text x="210" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1B365D">Shared Co-op Tool Wall</text>
+</svg>
