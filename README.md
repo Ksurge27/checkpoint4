@@ -9,7 +9,7 @@
   * *Secondary:* Local cyclists and experienced bike mechanics interested in volunteering or donating bikes/parts.
 
 ## Project Author (Solo Project)
-* **K’iandre Surgeon** — GitHub: `[Your-GitHub-Username]`
+* **K’iandre Surgeon** — GitHub: `Ksurge27`
 
 ## Pages Included (Complete 6-Page Site)
 * `index.html` — Home page introducing the co-op, Open Shop hours, and teaser cards to subpages.
